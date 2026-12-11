@@ -63,7 +63,7 @@ try{
   const ownerContext=await browser.newContext({viewport}),memberContext=await browser.newContext({viewport});
   const owner=await ownerContext.newPage(),member=await memberContext.newPage();
   const errors=[];for(const page of [owner,member])page.on('pageerror',e=>errors.push(e.message));
-  const username='journey'+viewport.width,email=username+'@example.test',subject='Synthetic support request '+viewport.width;
+  const username='journey'+viewport.width,subject='Synthetic support request '+viewport.width;
   async function login(page,user){
    await page.goto(base+'/signin');await page.locator('input[name=username]').fill(user);await page.locator('input[name=password]').fill(fixturePassword);
    const response=page.waitForResponse(r=>r.url()===base+'/auth/login'&&r.request().method()==='POST');
@@ -73,7 +73,7 @@ try{
    if(viewport.width<800)await page.getByRole('button',{name:'展开菜单',exact:true}).click();
    await page.locator('.sidebar').getByRole('button',{name:new RegExp('^'+label)}).click();
   }
-  await member.goto(base+'/register');await member.locator('input[name=username]').fill(username);await member.locator('input[name=email]').fill(email);await member.locator('input[name=password]').fill(fixturePassword);await member.getByRole('button',{name:'创建会员账号',exact:true}).click();
+  await member.goto(base+'/register');await member.locator('input[name=username]').fill(username);await member.locator('input[name=password]').fill(fixturePassword);await member.getByRole('button',{name:'创建会员账号',exact:true}).click();
   await member.getByRole('heading',{name:'注册已提交',exact:true}).waitFor();
   assert.equal((await login(member,username)).status(),401,'pending member must not log in');
   assert.equal((await login(owner,'browserowner')).status(),303);await owner.waitForURL('**/admin');
