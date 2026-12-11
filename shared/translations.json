@@ -1411,10 +1411,7 @@
     "en": "Last loaded:",
     "ms": "Kali terakhir dimuatkan:"
   },
-  "尚未取得本次实时授权清单；后台不会发布历史占位数据。": {
-    "en": "No current authorised list received. Historical placeholders will not be published.",
-    "ms": "Senarai semasa yang dibenarkan belum diterima. Data pemegang tempat lama tidak diterbitkan."
-  },
+  "当前授权目录正在确认；确认完成后才会发布最新目录。": {\n    "en": "The current authorised catalogue is being confirmed and will appear when ready.",\n    "ms": "Katalog yang dibenarkan sedang disahkan dan akan dipaparkan apabila sedia."\n  },
   "目录准备完成后会自动显示，不影响会员账号。": {
     "en": "The catalogue appears when ready without affecting member accounts.",
     "ms": "Katalog dipaparkan apabila sedia tanpa menjejaskan akaun ahli."
@@ -1423,22 +1420,13 @@
     "en": "No matching games",
     "ms": "Tiada permainan sepadan"
   },
-  "目录读取失败": {
-    "en": "Catalogue load failed",
-    "ms": "Katalog gagal dimuatkan"
-  },
+  "暂时无法读取游戏目录": {\n    "en": "The game catalogue is temporarily unavailable.",\n    "ms": "Katalog permainan tidak tersedia buat sementara."\n  },
   "请更换关键词。": {
     "en": "Try another keyword.",
     "ms": "Cuba kata kunci lain."
   },
-  "请点击“同步状态”重试；平台不会用历史或虚构游戏代替。": {
-    "en": "Click Sync status to retry. No historical or fabricated games will be substituted.",
-    "ms": "Klik Segerak status untuk mencuba semula. Permainan lama atau rekaan tidak digunakan."
-  },
-  "不会使用旧模板样位或虚构游戏；取得本次授权目录后才显示。": {
-    "en": "No old placeholders or fabricated games. Only the current authorised catalogue is shown.",
-    "ms": "Tiada pemegang tempat lama atau permainan rekaan. Hanya katalog semasa yang dibenarkan dipaparkan."
-  },
+  "请点击“同步状态”重试；平台只显示当前授权目录。": {\n    "en": "Select Sync status to try again. Only the current authorised catalogue is shown.",\n    "ms": "Pilih Segerak status untuk mencuba lagi. Hanya katalog semasa yang dibenarkan dipaparkan."\n  },
+  "游戏目录将在取得最新授权清单后显示。": {\n    "en": "The game catalogue will appear when the latest authorised list is available.",\n    "ms": "Katalog permainan akan dipaparkan apabila senarai terkini yang dibenarkan tersedia."\n  },
   "选择赞助商": {
     "en": "Choose sponsor",
     "ms": "Pilih penaja"
@@ -1495,14 +1483,8 @@
     "en": "Channel status cannot be confirmed",
     "ms": "Status saluran tidak dapat disahkan"
   },
-  "为保护资金，本页保持关闭；请稍后重试。": {
-    "en": "This page stays closed to protect funds. Retry later.",
-    "ms": "Halaman ini kekal ditutup untuk melindungi dana. Cuba kemudian."
-  },
-  "接线中 · 暂未开放": {
-    "en": "Connecting · Not open",
-    "ms": "Sedang disambungkan · Belum dibuka"
-  },
+  "该功能正在完成资金安全验证，完成后开放。": {\n    "en": "This feature is completing funds-safety checks and will open when ready.",\n    "ms": "Ciri ini sedang melengkapkan semakan keselamatan dana dan akan dibuka apabila sedia."\n  },
+  "正在完成接入 · 尚未开放": {\n    "en": "Integration in progress · Not yet available",\n    "ms": "Integrasi sedang dijalankan · Belum tersedia"\n  },
   "建单回传格式正在完成生产验收。": {
     "en": "Order response format is undergoing production acceptance.",
     "ms": "Format respons pesanan sedang melalui penerimaan pengeluaran."
@@ -1543,14 +1525,8 @@
     "en": "Order creation and verification implemented; production acceptance required before activation",
     "ms": "Penciptaan dan pengesahan pesanan dilaksanakan; penerimaan pengeluaran diperlukan sebelum pengaktifan"
   },
-  "通道适配尚未接入": {
-    "en": "Channel adapter not connected",
-    "ms": "Penyesuai saluran belum disambungkan"
-  },
-  "已停止新订单": {
-    "en": "New orders stopped",
-    "ms": "Pesanan baharu dihentikan"
-  },
+  "充值通道正在完成接入": {\n    "en": "Payment channel integration is in progress",\n    "ms": "Integrasi saluran pembayaran sedang dijalankan"\n  },
+  "新订单暂时关闭，完成验收后开放": {\n    "en": "New orders are temporarily closed and will open after acceptance",\n    "ms": "Pesanan baharu ditutup sementara dan akan dibuka selepas penerimaan selesai"\n  },
   "未提供": {
     "en": "Not provided",
     "ms": "Tidak diberikan"
@@ -1647,10 +1623,7 @@
     "en": "Supplier order response and checkout fields unconfirmed",
     "ms": "Respons pesanan dan medan kaunter bayaran pembekal belum disahkan"
   },
-  "结算保持关闭，等待厂家协议与生产验收": {
-    "en": "Settlement stays closed pending supplier agreement and production acceptance",
-    "ms": "Penyelesaian kekal ditutup sehingga perjanjian pembekal dan penerimaan pengeluaran"
-  },
+  "结算功能正在完成供应商协议与生产验收": {\n    "en": "Settlement is completing supplier agreement and production acceptance",\n    "ms": "Penyelesaian sedang melengkapkan perjanjian pembekal dan penerimaan pengeluaran"\n  },
   "存在未关闭的接线条件": {
     "en": "Connection conditions remain unresolved",
     "ms": "Syarat sambungan masih belum diselesaikan"
@@ -2579,18 +2552,12 @@
     "en": ": name unverified",
     "ms": ": nama belum disahkan"
   },
-  "供应商与钱包验收：未核实": {
-    "en": "Supplier and wallet acceptance: unverified",
-    "ms": "Penerimaan pembekal dan dompet: belum disahkan"
-  },
+  "供应商与钱包验收：待确认": {\n    "en": "Supplier and wallet acceptance: pending confirmation",\n    "ms": "Penerimaan pembekal dan dompet: menunggu pengesahan"\n  },
   "配置检查通过": {
     "en": "Configuration check passed",
     "ms": "Semakan konfigurasi lulus"
   },
-  "配置检查不等于上线验收。真实游戏、钱包和充值仍未通过生产验收。": {
-    "en": "Configuration checks are not launch acceptance. Real games, wallet and deposits have not passed production acceptance.",
-    "ms": "Semakan konfigurasi bukan penerimaan pelancaran. Permainan sebenar, dompet dan deposit belum lulus penerimaan pengeluaran."
-  },
+  "当前正在完成上线前验证；真实游戏、钱包和充值功能将在验证完成后开放。": {\n    "en": "Pre-launch verification is in progress. Real games, wallet and deposits will open after verification is complete.",\n    "ms": "Pengesahan sebelum pelancaran sedang dijalankan. Permainan sebenar, dompet dan deposit akan dibuka selepas pengesahan selesai."\n  },
   "返回运营后台": {
     "en": "Back to admin console",
     "ms": "Kembali ke konsol pentadbir"
@@ -2607,18 +2574,9 @@
     "en": "Deployment configuration",
     "ms": "Konfigurasi penggunaan"
   },
-  "数据库连接和备份恢复尚未由本页验证。": {
-    "en": "This page has not verified database connectivity or backup restoration.",
-    "ms": "Halaman ini belum mengesahkan sambungan pangkalan data atau pemulihan sandaran."
-  },
-  "发布阻塞": {
-    "en": "Release blockers",
-    "ms": "Halangan pelancaran"
-  },
-  "不可用示例余额或演示站代替原会员系统。": {
-    "en": "Example balances or demo sites cannot replace the original member system.",
-    "ms": "Baki contoh atau laman demo tidak boleh menggantikan sistem ahli asal."
-  },
+  "数据库连接和备份恢复：本页尚未完成验证。": {\n    "en": "Database connectivity and backup restoration are still pending verification on this page.",\n    "ms": "Sambungan pangkalan data dan pemulihan sandaran masih menunggu pengesahan pada halaman ini."\n  },
+  "上线前待完成事项": {\n    "en": "Pre-launch items to complete",\n    "ms": "Perkara sebelum pelancaran untuk diselesaikan"\n  },
+  "仅使用已核实的真实数据，不使用示例余额或演示数据。": {\n    "en": "Only verified live data is used; example balances and demo data are not used.",\n    "ms": "Hanya data langsung yang disahkan digunakan; baki contoh dan data demo tidak digunakan."\n  },
   "请先登录": {
     "en": "Sign in first",
     "ms": "Log masuk dahulu"
