@@ -119,6 +119,7 @@ SQLite 与嵌入式 PostgreSQL/PGlite 本地 HTTP 回归测试通过，包含事
 [云端交付与验收](docs/CLOUD_DELIVERY.md)说明独立 staging、四家充值公司的核实状态和发布门槛。
 总部后台新增“接入验收”入口；`npm run check:cloud` 只检查配置，`-- --live` 只读检查固定网关。
 `render.staging.yaml` 不更改正式服务或域名；数据库必须单独提供，不能把空库当成旧数据恢复。
+V17 全平台维护交接（V17 ONLY）可参考 [MASTER7_V17_PLATFORM_MAINTENANCE_HANDOVER_20261210](docs/MASTER7_V17_PLATFORM_MAINTENANCE_HANDOVER_20261210.md) 与 [V17 受控变更包模板](docs/MASTER7_V17_CHANGEPACK_REGISTER_TEMPLATE.md)。
 
 单人按依赖顺序收尾（Render 保全 → GSPAY+ → 回调闭环 → promos）可参考 [MASTER7 单人收尾 Playbook](docs/MASTER7_SINGLE_OPERATOR_FOLLOWUP_PLAYBOOK.md)。
 
